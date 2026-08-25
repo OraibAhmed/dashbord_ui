@@ -1,0 +1,311 @@
+<ion-content [fullscreen]="true" class="ion-padding">
+  
+  <!-- Header Section -->
+  <div class="dashboard-header">
+    <div class="header-titles">
+      <p class="subtitle">Welcome back,</p>
+      <div class="title-row">
+        <h1 class="main-title">habaNGhair Salon</h1>
+        <ion-icon name="heart-outline" class="title-icon"></ion-icon>
+      </div>
+      <p class="description">Here's how your social media is performing.</p>
+    </div>
+    
+    <div class="header-actions">
+      <ion-button fill="outline" class="date-picker-btn">
+        <ion-icon slot="start" name="calendar-outline"></ion-icon>
+        May 1 - May 31, 2024
+      </ion-button>
+    </div>
+  </div>
+
+  <!-- KPI Cards Section -->
+  <ion-grid class="kpi-grid ion-no-padding">
+    <ion-row>
+      <!-- Total Followers -->
+      <ion-col size="12" size-md="4" size-lg="2.4">
+        <ion-card class="kpi-card">
+          <div class="card-header">
+            <div class="icon-wrapper"><ion-icon name="people-outline"></ion-icon></div>
+            <span class="card-title">Total Followers</span>
+          </div>
+          <div class="card-value">2.68K <span class="trend up"><ion-icon name="arrow-up"></ion-icon> 24.6%</span></div>
+          <div class="card-footer">vs Apr 1 - Apr 30</div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Post Reach -->
+      <ion-col size="12" size-md="4" size-lg="2.4">
+        <ion-card class="kpi-card">
+          <div class="card-header">
+            <div class="icon-wrapper"><ion-icon name="paper-plane-outline"></ion-icon></div>
+            <span class="card-title">Post Reach</span>
+          </div>
+          <div class="card-value">35.7K <span class="trend up"><ion-icon name="arrow-up"></ion-icon> 37.2%</span></div>
+          <div class="card-footer">vs Apr 1 - Apr 30</div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Engagement Rate -->
+      <ion-col size="12" size-md="4" size-lg="2.4">
+        <ion-card class="kpi-card">
+          <div class="card-header">
+            <div class="icon-wrapper"><ion-icon name="heart-outline"></ion-icon></div>
+            <span class="card-title">Engagement Rate</span>
+          </div>
+          <div class="card-value">6.3% <span class="trend up"><ion-icon name="arrow-up"></ion-icon> 28.1%</span></div>
+          <div class="card-footer">vs Apr 1 - Apr 30</div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Profile Visits -->
+      <ion-col size="12" size-md="4" size-lg="2.4">
+        <ion-card class="kpi-card">
+          <div class="card-header">
+            <div class="icon-wrapper"><ion-icon name="person-outline"></ion-icon></div>
+            <span class="card-title">Profile Visits</span>
+          </div>
+          <div class="card-value">4.6K <span class="trend up"><ion-icon name="arrow-up"></ion-icon> 25.7%</span></div>
+          <div class="card-footer">vs Apr 1 - Apr 30</div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Website Clicks -->
+      <ion-col size="12" size-md="4" size-lg="2.4">
+        <ion-card class="kpi-card">
+          <div class="card-header">
+            <div class="icon-wrapper"><ion-icon name="mouse-outline"></ion-icon></div>
+            <span class="card-title">Website Clicks</span>
+          </div>
+          <div class="card-value">892 <span class="trend up"><ion-icon name="arrow-up"></ion-icon> 46.8%</span></div>
+          <div class="card-footer">vs Apr 1 - Apr 30</div>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <!-- Middle Row: Charts & Quote -->
+  <ion-grid class="middle-grid ion-no-padding">
+    <ion-row>
+      <!-- Follower Growth Line Chart -->
+      <ion-col size="12" size-lg="6">
+        <ion-card class="chart-card">
+          <div class="chart-header">
+            <h3>Follower Growth</h3>
+            <div class="chart-total">
+              <span class="total-val">2,680</span>
+              <span class="total-label">Total Followers</span>
+            </div>
+          </div>
+          <div class="chart-container line-chart-container">
+             <canvas id="lineChart"></canvas>
+          </div>
+          <div class="chart-footer-badge">
+            <ion-icon name="trending-up-outline"></ion-icon> Your followers increased by 24.6% this month!
+          </div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Engagement Overview Donut Chart -->
+      <ion-col size="12" size-lg="3">
+        <ion-card class="chart-card donut-card">
+          <div class="chart-header">
+            <h3>Engagement Overview</h3>
+          </div>
+          <div class="donut-content">
+            <div class="chart-container donut-chart-container">
+               <canvas id="donutChart"></canvas>
+               <div class="donut-inner-text">
+                  <span class="donut-val">6.3%</span>
+                  <span class="donut-label">Engagement<br>Rate</span>
+               </div>
+            </div>
+            <div class="donut-legend">
+              <div class="legend-item"><ion-icon name="heart" class="likes"></ion-icon> Likes <span class="val">2.1K</span></div>
+              <div class="legend-item"><ion-icon name="chatbubble" class="comments"></ion-icon> Comments <span class="val">412</span></div>
+              <div class="legend-item"><ion-icon name="paper-plane" class="shares"></ion-icon> Shares <span class="val">268</span></div>
+              <div class="legend-item"><ion-icon name="bookmark" class="saves"></ion-icon> Saves <span class="val">176</span></div>
+            </div>
+          </div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Quote Card -->
+      <ion-col size="12" size-lg="3">
+        <ion-card class="quote-card">
+          <ion-icon name="format-quote" class="quote-icon"></ion-icon>
+          <blockquote>Beauty is more than appearance—it's confidence, care, and connection.</blockquote>
+          <p>Our mission is to bring out the best in every client, every day.</p>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <!-- Bottom Row: Posts, Consistency, Platform -->
+  <ion-grid class="bottom-grid ion-no-padding">
+    <ion-row>
+      <!-- Top Performing Posts -->
+      <ion-col size="12" size-lg="4">
+        <ion-card class="list-card">
+          <div class="card-header">
+            <h3>Top Performing Posts</h3>
+          </div>
+          <ion-list lines="none">
+            <ion-item class="post-item">
+              <div class="post-thumb" style="background-image: url('assets/post1.jpg');"></div>
+              <ion-label>
+                <h2>Balayage Transformation</h2>
+                <p>May 12, 2024</p>
+              </ion-label>
+              <div slot="end" class="post-reach">
+                <span class="val">6.8K</span>
+                <span class="lbl">Reach</span>
+              </div>
+            </ion-item>
+            <ion-item class="post-item">
+              <div class="post-thumb" style="background-image: url('assets/post2.jpg');"></div>
+              <ion-label>
+                <h2>Healthy Hair Care Tips</h2>
+                <p>May 5, 2024</p>
+              </ion-label>
+              <div slot="end" class="post-reach">
+                <span class="val">5.2K</span>
+                <span class="lbl">Reach</span>
+              </div>
+            </ion-item>
+            <ion-item class="post-item">
+              <div class="post-thumb" style="background-image: url('assets/post3.jpg');"></div>
+              <ion-label>
+                <h2>New Treatment Alert!</h2>
+                <p>May 20, 2024</p>
+              </ion-label>
+              <div slot="end" class="post-reach">
+                <span class="val">4.7K</span>
+                <span class="lbl">Reach</span>
+              </div>
+            </ion-item>
+          </ion-list>
+          <ion-button expand="block" fill="outline" class="view-all-btn">View All Posts</ion-button>
+        </ion-card>
+      </ion-col>
+
+      <!-- Posting Consistency -->
+      <ion-col size="12" size-lg="4">
+        <ion-card class="consistency-card">
+          <div class="card-header">
+            <h3>Posting Consistency</h3>
+            <p>You posted 21 times this month.</p>
+          </div>
+          <div class="heatmap-grid">
+            <div class="days">
+              <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+            </div>
+            <!-- Generating generic dots for visual resemblance -->
+            <div class="dots-row">
+              <div class="dot level-1"></div><div class="dot level-3"></div><div class="dot level-2"></div><div class="dot level-4"></div><div class="dot level-1"></div><div class="dot level-2"></div><div class="dot level-1"></div>
+            </div>
+            <div class="dots-row">
+              <div class="dot level-2"></div><div class="dot level-4"></div><div class="dot level-3"></div><div class="dot level-1"></div><div class="dot level-2"></div><div class="dot level-3"></div><div class="dot level-2"></div>
+            </div>
+            <div class="dots-row">
+              <div class="dot level-3"></div><div class="dot level-2"></div><div class="dot level-1"></div><div class="dot level-4"></div><div class="dot level-1"></div><div class="dot level-4"></div><div class="dot level-1"></div>
+            </div>
+            <div class="dots-row">
+              <div class="dot level-1"></div><div class="dot level-1"></div><div class="dot level-3"></div><div class="dot level-2"></div><div class="dot level-3"></div><div class="dot level-1"></div><div class="dot level-1"></div>
+            </div>
+          </div>
+          <div class="heatmap-legend">
+            <div class="dot level-4"></div> <span>More Posts</span>
+            <div class="dot level-1"></div> <span>Less Posts</span>
+          </div>
+        </ion-card>
+      </ion-col>
+
+      <!-- Platform Breakdown -->
+      <ion-col size="12" size-lg="4">
+        <ion-card class="platform-card">
+          <div class="card-header">
+            <h3>Platform Breakdown</h3>
+          </div>
+          <div class="platform-list">
+            <!-- Instagram -->
+            <div class="platform-item">
+              <ion-icon name="logo-instagram" class="platform-icon ig"></ion-icon>
+              <div class="platform-info">
+                <div class="stats">
+                  <span class="val">1.9K</span><span class="lbl">Followers</span>
+                </div>
+                <div class="progress-bar"><div class="fill ig-fill" style="width: 70%"></div></div>
+              </div>
+              <div class="trend up"><ion-icon name="arrow-up"></ion-icon> 28.3%</div>
+            </div>
+            <!-- Facebook -->
+            <div class="platform-item">
+              <ion-icon name="logo-facebook" class="platform-icon fb"></ion-icon>
+              <div class="platform-info">
+                <div class="stats">
+                  <span class="val">620</span><span class="lbl">Followers</span>
+                </div>
+                <div class="progress-bar"><div class="fill fb-fill" style="width: 45%"></div></div>
+              </div>
+              <div class="trend up"><ion-icon name="arrow-up"></ion-icon> 18.7%</div>
+            </div>
+            <!-- TikTok -->
+            <div class="platform-item">
+              <ion-icon name="logo-tiktok" class="platform-icon tt"></ion-icon>
+              <div class="platform-info">
+                <div class="stats">
+                  <span class="val">120</span><span class="lbl">Followers</span>
+                </div>
+                <div class="progress-bar"><div class="fill tt-fill" style="width: 15%"></div></div>
+              </div>
+              <div class="trend up"><ion-icon name="arrow-up"></ion-icon> 15.4%</div>
+            </div>
+            <!-- Pinterest -->
+            <div class="platform-item">
+              <ion-icon name="logo-pinterest" class="platform-icon pt"></ion-icon>
+              <div class="platform-info">
+                <div class="stats">
+                  <span class="val">70</span><span class="lbl">Followers</span>
+                </div>
+                <div class="progress-bar"><div class="fill pt-fill" style="width: 8%"></div></div>
+              </div>
+              <div class="trend up"><ion-icon name="arrow-up"></ion-icon> 10.2%</div>
+            </div>
+          </div>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <!-- Footer Banner -->
+  <div class="footer-banner">
+    <div class="banner-content">
+      <div class="trophy-section">
+        <div class="trophy-icon-wrapper">
+          <ion-icon name="trophy"></ion-icon>
+        </div>
+        <div class="text">
+          <h3>Amazing work!</h3>
+          <p>Your content, consistency, and connection are driving real results.</p>
+        </div>
+      </div>
+      <div class="tips-section">
+        <div class="tip">
+          <ion-icon name="trending-up-outline"></ion-icon>
+          <span>Keep creating high-quality content.</span>
+        </div>
+        <div class="tip">
+          <ion-icon name="people-outline"></ion-icon>
+          <span>Keep engaging with your audience.</span>
+        </div>
+        <div class="tip">
+          <ion-icon name="navigate-circle-outline"></ion-icon>
+          <span>Keep growing your beautiful brand.</span>
+        </div>
+      </div>
+    </div>
+    <div class="signature">You're doing great! <ion-icon name="heart-outline"></ion-icon></div>
+  </div>
+
+</ion-content>

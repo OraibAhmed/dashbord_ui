@@ -1,0 +1,43 @@
+:root {
+  /** Primary Colors **/
+  --ion-color-primary: #d18a67;
+  --ion-color-primary-rgb: 209,138,103;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #b8795b;
+  --ion-color-primary-tint: #d69676;
+
+  /** Dashboard Specific **/
+  --bg-body: #f5ede6;
+  --bg-sidebar: #302018;
+  --bg-card: #ffffff;
+  
+  --text-dark: #2c201a;
+  --text-muted: #8b796d;
+  --text-light: #ffffff;
+  
+  --accent-green: #568a5c;
+  --accent-peach: #eac9b8;
+  --accent-brown: #5d4037;
+
+  /** Fonts **/
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --ion-font-family: var(--font-sans);
+}
+
+/* Optional Dark Mode (Not required for this design, but good practice to clear out defaults) */
+@media (prefers-color-scheme: dark) {
+  /* We'll force light mode for this specific dashboard design to match the image perfectly */
+  body {
+    --ion-background-color: var(--bg-body);
+    --ion-text-color: var(--text-dark);
+  }
+}
+
+body {
+  background: var(--bg-body);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+}

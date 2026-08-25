@@ -1,0 +1,125 @@
+ion-menu {
+  --width: 250px;
+  --ion-background-color: var(--bg-sidebar);
+}
+
+.sidebar-content {
+  --background: var(--bg-sidebar);
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0 20px 0;
+  background: var(--bg-sidebar);
+
+  .logo-circle {
+    width: 140px;
+    height: 140px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    h2 {
+      font-family: var(--font-serif);
+      color: var(--text-light);
+      margin: 0;
+      font-size: 20px;
+      font-weight: 500;
+    }
+    
+    p {
+      color: var(--text-muted);
+      font-size: 10px;
+      margin: 5px 0 0 0;
+      letter-spacing: 2px;
+    }
+  }
+}
+
+ion-list {
+  background: transparent;
+  padding-top: 10px;
+  
+  ion-item {
+    --background: transparent;
+    --color: #b0a39a;
+    --border-color: transparent;
+    font-size: 14px;
+    margin: 4px 16px;
+    border-radius: 8px;
+    font-weight: 400;
+
+    ion-icon {
+      color: #b0a39a;
+      font-size: 18px;
+      margin-right: 12px;
+    }
+
+    &.selected {
+      --background: rgba(209, 138, 103, 0.2); /* primary color with opacity */
+      --color: var(--text-light);
+      font-weight: 500;
+      
+      ion-icon {
+        color: var(--text-light);
+      }
+    }
+
+    &::part(native):hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+  }
+}
+
+.premium-card {
+  margin: 40px 20px 20px 20px;
+  padding: 24px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  text-align: center;
+
+  .diamond-icon {
+    font-size: 32px;
+    color: var(--ion-color-primary);
+    margin-bottom: 12px;
+  }
+
+  h3 {
+    color: var(--text-light);
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 8px 0;
+  }
+
+  p {
+    color: #b0a39a;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 0 0 16px 0;
+  }
+
+  ion-button {
+    --background: transparent;
+    --border-color: var(--ion-color-primary);
+    --border-style: solid;
+    --border-width: 1px;
+    --color: var(--ion-color-primary);
+    --box-shadow: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    height: 36px;
+    margin: 0;
+
+    &::part(native):hover {
+      --background: rgba(209, 138, 103, 0.1);
+    }
+  }
+}
